@@ -1,0 +1,1 @@
+Welcome to the IS2026_SU_Team25_smart_irrigation_system wiki!
