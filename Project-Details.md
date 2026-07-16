@@ -1,4 +1,4 @@
-##Project name
+## Project Name
 smart irrigation system
 ___
 
