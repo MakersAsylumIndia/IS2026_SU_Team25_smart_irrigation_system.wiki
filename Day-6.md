@@ -1,3 +1,5 @@
+
+<img width="1204" height="1600" alt="1000086929" src="https://github.com/user-attachments/assets/aed4ce59-d0b6-4b48-b558-c60e9e16d495" />
 ## DAY 6
 Today started with a recap of yesterday's briefing. Amber Ma'am introduced the Maker Passport and explained how to fill it. Then, Sushmita Ma'am gave us a white sheet to write a thank-you note for our donors.
 
