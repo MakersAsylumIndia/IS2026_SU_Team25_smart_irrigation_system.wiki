@@ -5,5 +5,6 @@ Later, our team discussed the project pitch and tested our Smart Irrigation Syst
 ___
 
 
-Reflection (Team 25)
+***Reflection (Team 25)***
+
 Today taught our team the importance of preparation, teamwork, and continuous improvement. We learned that testing our project thoroughly before presenting it is essential to ensure everything works properly. We also realized that constructive feedback helps improve both the project and our presentation skills. Finally, writing a thank-you note reminded us of the importance of expressing gratitude to the people who support our learning journey.anool sir
