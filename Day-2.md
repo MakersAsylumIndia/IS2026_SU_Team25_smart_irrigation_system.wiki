@@ -1,5 +1,6 @@
 
-<img width="4160" height="3120" alt="IMG20260718170300" src="https://github.com/user-attachments/assets/7950e35a-daa1-4db5-8346-de4eb094ca09" />
+<img width="720" height="1570" alt="IMG-20260717-WA0003 (1)" src="https://github.com/user-attachments/assets/09c320ca-3ccb-4039-b59c-c6bfbeecacfb" />
+
 Date-14.07.2026
 
 **Group-25**
