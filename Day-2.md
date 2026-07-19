@@ -1,4 +1,6 @@
 
+<img width="4160" height="3120" alt="IMG20260716130633" src="https://github.com/user-attachments/assets/a03dc8fc-9a51-4164-8580-4a293ebaf522" />
+
 
 
 Date-14.07.2026
