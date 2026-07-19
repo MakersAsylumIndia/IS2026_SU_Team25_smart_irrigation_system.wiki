@@ -1,3 +1,5 @@
+
+<img width="1204" height="1600" alt="IMG-20260718-WA0003 (1)" src="https://github.com/user-attachments/assets/183a57e5-b1b6-4929-928c-8e1f42f79fc6" />
 Date-15.07.2026
 
 **Group-25**
