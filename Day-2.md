@@ -1,5 +1,5 @@
 
-<img width="720" height="1570" alt="IMG-20260717-WA0003 (1)" src="https://github.com/user-attachments/assets/09c320ca-3ccb-4039-b59c-c6bfbeecacfb" />
+
 
 Date-14.07.2026
 
